@@ -1,0 +1,30 @@
+
+Key Focus:
+
+SQL → Reduce data duplication
+
+NoSQL → Easy to scale and change
+
+Data Storage:
+
+SQL → Tables with fixed rows & columns
+
+NoSQL → Flexible: JSON, key-value, wide-column, graph
+
+Schema:
+
+SQL → Rigid / fixed
+
+NoSQL → Flexible / dynamic
+
+Object Mapping:
+
+SQL → Needs ORM (object-relational mapping)
+
+NoSQL → Usually maps directly to objects (e.g., MongoDB)
+
+Scaling:
+
+SQL → Vertical (bigger server)
+
+NoSQL → Horizontal (many servers)
